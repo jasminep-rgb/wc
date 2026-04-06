@@ -1,0 +1,4 @@
+agent-framework-core
+openpyxl
+python-dotenv
+httpx
